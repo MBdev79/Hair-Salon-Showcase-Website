@@ -1,0 +1,1248 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Lato", sans-serif;
+    background: transparent;
+}
+
+#sfondo-slide{
+    position: fixed;
+    z-index: -1;
+    width: auto;
+    height: 810px;
+    margin-top: 65px;
+}
+
+#link-social{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    height: 65px;
+    color: white;
+    font-family: "Bodoni Moda", serif;
+    font-size: 19px;
+    align-items: center;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+#loghi-social{
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 991px){
+    #navbarNav{
+        background-color: rgb(255, 255, 255);
+        
+    }
+
+}
+
+@media (max-width: 768px) {
+    .navbar-toggler{
+        margin-top: 40px;
+    }
+
+}
+
+@media  (max-width: 600px){
+    #link-social{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    height: 65px;
+    color: white;
+    font-family: "Bodoni Moda", serif;
+    font-size: 15px;
+    align-items: center;
+}
+}
+
+@media (max-width: 458px){
+    #link-social{
+        height: 85px;
+    }
+}
+
+@media (max-width: 420px){
+    #link-social{
+        height: 135px;
+    }
+}
+
+#testata{
+    position: relative;
+    width: 100%;
+    height: 160px;
+    background-color: whitesmoke;
+}
+
+#h2-hairsheaven{
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    font-style: normal;
+    border-left: 3px ridge black;
+    border-right: 3px ridge black;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#testata-navbar{
+    position: absolute;
+    width: 800px;
+    right: 20px;
+    top: 50px;
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    font-style: normal;
+    padding-left: 30px;
+    z-index: 2000;
+}
+
+#testata-titolo{
+    position: relative;
+    width: 500px;
+    left: 20px;
+    top: 35px;
+}
+
+@media (max-width: 1206px){
+    #testata {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 160px;
+    background-color: whitesmoke;
+    }
+
+#testata-navbar {
+    height: 160px;
+    width: 100%;
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+#testata-titolo {
+    width: 100%;
+}
+
+#h2-hairsheaven {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    font-style: normal;
+    margin-top: -11px;
+    margin-left: 750px;
+    border-left: none;
+    border-right: none;
+    z-index: 9999;
+}
+} 
+
+@media (max-width: 992px){
+    #maxwidth992 {
+        display: none;
+    }
+    #h2-hairsheaven{
+        margin-top: 27px;
+        margin-left: 60px;
+    }
+}
+
+.container-menu {
+    padding-left: 0;
+    display: flex;
+}
+
+.navbar .nav-link{
+    color: black !important;
+}
+
+.navbar-nav{
+    gap: 15px;
+}
+
+.mia-navbar{
+    background-color: whitesmoke;
+}
+
+#chiamaci{
+    margin-top: 10px;
+}
+
+.divisorio{
+    width: 100%;
+    height: 60px;
+    background: transparent;
+}
+
+#div-1{
+    display: flex;
+    width: 100%;
+    height: auto;
+    
+    flex-direction: column;
+    background-color: hsla(0, 0%, 0%, 0.6);
+    
+}
+
+#col1{
+    width: 100%;
+    height: auto;
+    /*margin-top: 220px;*/
+    margin-right: 25px;
+}
+
+#col2{
+    width: 100%;
+    height: auto;
+    margin-left: 25px;
+    margin-bottom: 16px;
+}
+
+h2{
+    position: absolute;
+    justify-content: center;
+    margin-top: 15px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+h1{
+    
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    order: 1;
+    margin-top: 15px;
+    margin-bottom: 34px;
+    
+}
+
+.container{
+    width: 100%;
+    order: 2;
+}
+
+#par-div1{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: white;
+    font-weight: 400;
+}
+
+.carousel-item{
+    border: 1px solid white;
+}
+
+@media (max-width: 992px){
+   
+    #rowcol{
+        display: flex !important;
+        width: 100% !important;
+        height: auto !important;
+        flex-direction: column !important;
+    }
+
+    #container-div1{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #col1{
+        order: 1;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+    }
+
+    #col2{
+        order: 2;
+        width: 100% !important;
+        height: auto !important;
+        margin-bottom: 22px;
+        }
+}
+
+h3{
+    font-family: "Bodoni Moda", serif;
+    font-size: 23px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+#div-2{
+    width: 100%;
+    height: 450px;
+    background-color: rgb(241, 220, 242);
+}
+
+#foto-div2{
+    height: 100%;
+    width: 820px;
+}
+
+#img-div2{
+    height: 450px;
+    width: 809px;
+    border: 1px solid white;
+}
+
+#para-div2{
+    height: 450px;
+    width: 100%px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+}
+
+#par-div2{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    font-weight: 400;
+    margin-bottom: 22px;
+    margin-left: 30px;
+    margin-right: 34px;
+    text-align: center;
+    justify-content: center;
+}
+
+#h3-div2{
+    margin-bottom: 35px;
+}
+
+@media (max-width: 1320px) {
+    #foto-div2{
+    width: 100%;
+    height: 100%;
+    }
+    
+    #img-div2{
+        width: 100%;
+        height: 100%;
+    }
+    
+    #div-2{
+        width: 100%;
+        display: flex;
+        background-color: rgb(241, 220, 242);
+    }
+}
+
+@media (max-width: 1035px) {
+
+    #div-2 {
+    height: fit-content;
+    }
+    #div-2 .row{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        margin-bottom: auto;
+    }
+
+
+
+    #foto-div2 {
+        order: 2;
+        width: 95%;
+        height: 95%;
+        margin-top: 5px;
+    }
+        
+    #para-div2{
+        order: 1;
+    }
+}
+
+@media (max-width: 428px){
+    #h3-div2{
+        margin-top: 32px;
+        margin-left: 2px;
+        margin-right: 1px;
+    }
+
+    #para-div2{
+        height: 560px;
+    }
+
+    #contatti-footer{
+        height: 228px;
+    }
+}
+
+@media (max-width: 414px) {
+    #h3-div2{
+        margin-top: 79px;
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    #para-div2{
+        height: 470px;
+    }
+
+    #img-div4{
+        margin-top: 17px;
+    }
+
+    #contatti-footer{
+        
+        
+    }
+
+    
+}
+
+@media (max-width: 390px){
+    #lista{
+        margin-left: -36px;
+        
+    }
+
+   
+}
+
+@media (max-width: 375px){
+    #h3-div2{
+        margin-top: 144px;
+    }
+
+    #foto-div2{
+        margin-top: 78px;
+    }
+
+    #h3-div4{
+        margin-top: 78px;
+    }
+
+    #parag-contatti{
+        margin-top: 28px;
+    }
+
+    #madeby{
+        margin-top: 9px;
+    }
+
+    #h2-div9{
+        margin-top: 18px;
+    }
+
+    
+}
+    
+
+
+#div-3{
+    width: 100%;
+    background-color: aqua;
+}
+
+#div-3 .container-fluid{
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin: 0;
+}
+
+#div-3 .row{
+    margin: 0;
+    height: auto;
+}
+
+#div-3 .col-3{
+    padding: 0 !important;
+    height: 100%;
+}
+
+.imgx4{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 1/1;
+    border: 1px solid white;
+}
+
+#div-4{
+    width: 100%;
+    height: 450px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+#par-div4{
+    height: 450px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid white;
+}
+
+#h3-div4{
+    font-family: "Bodoni Moda", serif;
+    font-size: 23px;
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+#p-div4{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    font-weight: 400;
+    margin-bottom: 22px;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 45px;
+}
+
+#img-div4{
+    height: 450px;
+    width: 809px;
+    border: 1px solid white;
+}
+
+#img4{
+    height: 100%;
+    width: 809px;
+    border: 1px solid white;
+}
+
+@media (max-width: 1288px) {
+    #div-4{
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    #par-div4{
+        order: 1;
+    }
+
+    #img-div4{
+        order: 2;
+    }
+}
+
+@media (max-width: 830px){
+    #img-div4{
+        width: 100%;
+        height: auto;
+    }
+
+    #img4{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 434px){
+    #par-div4{
+        height: 510px;
+
+    }
+}
+
+
+
+
+.highlight{
+    font-weight: bold;
+}
+
+.acol{
+    color: black;
+}
+
+#div5{
+    display: flex;
+    width: 100%;
+   height: auto;
+}
+
+#div5-par{
+    display: flex;
+    width: 50%;
+    height: 383px;
+    background-color: hsla(0, 0%, 0%, 0.6);
+   
+    justify-content: center;
+    text-align: center;
+}
+
+#h2-div5{
+    justify-content: center;
+    margin-top: 40px;
+    height: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    color: white;
+    font-size: 25px;
+    
+}
+
+#par-div5{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: white;
+    font-weight: 400;
+    text-align: center;
+    width: 90%;
+    margin: 96px auto;
+}
+
+#div5-video{
+    width: 50%;
+    height: 383px;
+    background-color: black;
+}
+
+#video{
+    width: 100%;
+    height: auto;
+    border: 1px solid white;
+}
+
+@media (max-width: 1428px){
+    #div5 {
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+        height: auto;
+        padding-bottom: 20px;
+        }
+
+    #div5-par{
+        order: 1;
+        width: 100%;
+        height: auto;
+    }
+
+    #div5-par p{
+        align-items: center;
+    }
+
+    #div5-video{
+        order: 2;
+        width: 100%;
+        height: auto;
+        border: 1px solid white;
+    }
+
+    #video{
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 823px) {
+   #div5-video{
+    width: 100%;
+    height: auto;
+   }
+}
+
+@media (max-width: 563px) {
+    #h1-div5{
+        margin-top: 50px;
+    }
+}
+
+#div6{
+    width: 100%;
+    height: auto;
+    display: flex;
+    background-color: gray;
+    
+}
+
+#row1{
+    width: 100%;
+    height: 500px;
+    display: flex;
+}
+
+#slide-div6{
+    width: 55%;
+    height: auto;
+    overflow: hidden;
+    border: 1px solid white;
+} 
+
+.carosello{
+    width: 100%;
+}
+
+#carouselExampleAutoplaying3{
+    width: 100%;
+    height: auto;
+}
+
+#para-div6{
+    width: 45%;
+    height: 500px;
+    background-color: rgb(241, 220, 242);
+    justify-content: center;
+}
+
+#h2-div6{
+    margin-top: 15px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 25px;
+    font-weight: 600;
+    font-weight: 600;
+    margin-left: 238px;
+    margin-top: 47px;
+}
+
+#paragrafo-div6{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: black;
+    font-weight: 400;
+    margin-top: 114px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+@media (max-width: 1372px){
+    #row1{
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+    }
+
+    #slide-div6,
+    #para-div6{
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    #paragrafo-div6{
+        padding: auto;
+    }
+
+    #para-div6{
+        display: flex;
+    }
+
+    #h2-div6{
+        text-align: center;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #slide-div6{
+        order: 2;
+    }
+
+    #para-div6{
+        order: 1;
+    }
+}
+
+#div7{
+    width: 100%;
+    height: 250px;
+    display: flex;
+}
+
+#para-div7{
+    width: 60%;
+    height: 250px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+#h2-div7{ 
+    margin-top: 21px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 25px;
+    font-weight: 600;
+    font-weight: 600;
+    text-align: center;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+#colori{
+    width: 40%;
+    height: 250px;
+    border: 1px solid white;
+}
+
+#paragrafo-div7{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: black;
+    font-weight: 400;
+    margin-top: 69px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+@media (max-width: 1449px) {
+    #paragrafo-div7{
+        margin-top: 52px;
+    }
+
+    #h2-div7{
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 1247px) {
+    #div7{
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+
+    #para-div7 {
+        width: 100%;
+        order: 1;
+        height: auto;
+    }
+
+    #colori {
+        order: 2;
+        width: 100%;
+        height: auto;
+    }
+
+    #colori img {
+        object-fit: contain;
+        width: 100%;
+        height: auto;
+    }
+}
+
+#div8{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    background-color: gold;
+}
+
+.img-div8 {
+    width: 25%;
+    height: 350px;
+    border: 1px solid white;
+}
+
+.img-div8 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#div8 img{
+    filter: grayscale(100%);
+}
+
+#div9{
+    display: flex;
+    width: 100%;
+    height: 390px;
+}
+
+#img-div9{
+    width: 45%;
+    height: 390px;
+    border: 1px solid white;
+}
+
+#img-div9 img {
+    width: 100%;
+    height: 100%;
+}
+
+#par-div9{
+    width: 55%;
+    height: 390px;
+    background-color: rgb(245, 235, 253);
+    justify-content: center;
+    display: flex;
+}
+
+#h2-div9{
+    margin-top: 18px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 25px;
+    font-weight: 600;
+    font-weight: 600;
+    text-align: center;
+}
+
+#paragrafo-div9{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: black;
+    font-weight: 400;
+    margin-top: 82px;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center;
+}
+
+@media (max-width: 1306px){
+    #div9{ height: auto;
+        flex-direction: column;
+    }
+
+    #par-div9{
+        width: 100%;
+        height: auto;
+        order: 1;
+    }
+
+    #img-div9{
+        width: 100%;
+        height: auto;
+        order: 2;
+    }
+
+}
+
+#div-10{
+    width: 100%;
+    height: auto;
+    
+    display: flex;
+    
+    background-color: rgb(241, 220, 242);
+}
+
+#listino{
+    width: 50%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+   
+}
+
+#h2-div10{
+    margin-top: 21px;
+    margin-left: 70px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 32px;
+    font-weight: 600;
+    font-weight: 600;
+    margin-top: 20px;
+    border-bottom: 2px outset black;
+}
+
+#lista{
+    max-height: 542px;
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: black;
+    font-weight: 400;
+    margin-top: 82px;
+    
+}
+
+#lista ul{
+    margin-left: 40px;
+}
+
+#img-div10{
+    width: 50%;
+    height: auto;
+    border: 1px solid white;
+}
+
+#img-div10 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 1207px) {
+    #div-10{
+        flex-direction: column;
+        
+    }
+
+    #listino{
+        width: 100%;
+        max-height: 660px;
+        order: 1;
+        justify-content: center;
+    }
+
+    #img-div10{
+        width: 100%;
+        order: 2;
+    }
+
+    #h2-div10{
+        text-align: center;
+        margin: 10px auto;
+    }
+
+   
+}
+
+#div-11{
+    width: 100%;
+    height: 600px;
+    background-color: white;
+    display: flex;
+}
+
+#img-div11{
+    width: 50%;
+    height: 600px;
+}
+
+#img-div11 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid white;
+}
+
+#listino2{
+    width: 50%;
+    max-height: 668px;
+    justify-content: center;
+}
+
+#h2-div11{
+    margin-top: 42px;
+    margin-left: 70px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 32px;
+    font-weight: 600;
+    font-weight: 600;
+    border-bottom: 2px outset black;
+}
+
+#lista2{
+    max-height: 430px;
+    margin-top: 107px;
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: black;
+    font-weight: 400;
+    /*margin-left: 40px;*/
+}
+
+@media (max-width: 390px){
+   
+    }
+
+
+@media (max-width: 1207px){
+    #div-11{
+        height: auto;
+        flex-direction: column;
+    }
+
+    #img-div11{
+        order: 2;
+        width: 100%;
+        height: auto;
+    }
+
+    #listino2{
+        order: 1;
+        width: 100%;
+        justify-content: center;
+        display: flex;
+    }
+
+    #h2-div11{
+        text-align: center;
+        margin: 10px auto;
+    }
+}
+
+#div-12{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    position: relative;
+}
+
+#imgf1{
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#imgf2{
+    width: 50%;
+    object-fit: cover;
+}
+
+#cover{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    gap: 50px;
+    background-color: hsla(0, 0%, 0%, 0.7);
+    border: 1px solid white;
+}
+
+#indirizzo2{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+#orari2{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+#telefono2{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+.h3finali{
+    font-family: "Bodoni Moda", serif;
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 600;
+    color: white;
+}
+
+.paragrafo-finale{
+    font-size: 22px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    color: white;
+    font-weight: 400;
+}
+
+#indirizzo, #orari, #telefono img{
+    width: 50px;
+    height: 50px;
+}
+
+@media (max-width: 1207px){
+    #div-12{
+        height: auto;
+    }
+}
+
+@media (max-width: 887px){
+    #div-12{
+        width: 100%;
+        height: 100%;
+    }
+    
+    #cover{
+        height: 100%;
+    }
+    
+    #imgf1{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #imgf2{
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+#contatti-footer{
+    width: 100%;
+    max-height: 270px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#parag-contatti{
+    font-size: 20px;
+    font-family: "Bodoni Moda", serif;
+    font-style: normal;
+    font-weight: 400;
+    text-align: center;
+}
+
+#madeby{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#p-madeby{
+    color: red;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    margin: 0;
+}
+
+#col-madeby{
+    color: white;
+}
+
+
+
+
